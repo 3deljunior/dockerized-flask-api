@@ -5,7 +5,7 @@ on:
       - main
 jobs:
   eg-job:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     steps:
       - name: afs
         run: echo "Hello Youssef Adel , Welcome to your 1st CI/CD pipeline with Github Actions! " 
