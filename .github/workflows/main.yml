@@ -1,0 +1,11 @@
+name: Docker-pl
+on:
+  push: 
+    branches:
+      - main
+jobs:
+  eg-job:
+    runs-on: ubuntu-slim
+    steps:
+      - name: afs
+        run: echo "Hello Youssef Adel , Welcome to your 1st CI/CD pipeline with Github Actions! " 
